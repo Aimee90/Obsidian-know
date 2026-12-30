@@ -1,7 +1,10 @@
 # Obsidian 工作区状态：每台设备不同，不入库
-.obsidian/workspace.json
-.obsidian/workspace-mobile.json
-.obsidian/cache/
+**/.obsidian/workspace.json
+**/.obsidian/workspace-mobile.json
+**/.obsidian/cache/
+
+# 独立 vault：自带 .obsidian，单独建仓库管理，避免嵌套 Git 仓库
+zoo知识库/
 
 # 回收站与系统垃圾文件
 .trash/
