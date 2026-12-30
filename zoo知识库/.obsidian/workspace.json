@@ -1,0 +1,204 @@
+{
+  "main": {
+    "id": "4f23b949ea82ad43",
+    "type": "split",
+    "children": [
+      {
+        "id": "cc4d098230477689",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "896d780643641a92",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "新标签页"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "6b17b542b8e425e5",
+    "type": "split",
+    "children": [
+      {
+        "id": "9fdc074400e14f67",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "74b3a2d4cf6665b3",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "fd8a634533dab89b",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "1d416d833ea29f29",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "1d34fedcaba9938e",
+    "type": "split",
+    "children": [
+      {
+        "id": "929bf5e1b7983e54",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "388036c77b58eaf8",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "JavaScript.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "fa8c215a8a1162f1",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "JavaScript.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "77317eaed4829364",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "1e2416cc447370f7",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "359b5ebac40c86b7",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "JavaScript.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "896d780643641a92",
+  "lastOpenFiles": [
+    "未命名.base",
+    "file:D:/zl/Obsidian-知识库/from-workbuddy/大疆官方API主要功能点与接口研究.md",
+    "JavaScript.md",
+    "prototype.md",
+    "未命名.canvas",
+    "2026-12-23.md",
+    "欢迎.md",
+    "file:C:/Users/YY/Downloads/Vue3-api.md",
+    "file:D:/zl/Obsidian-知识库/from-workbuddy/frame/react/知识图谱思维导图.md",
+    "file:D:/zl/Obsidian-知识库/from-workbuddy/frame/react/知识图谱.md",
+    "file:D:/zl/Obsidian-知识库/from-workbuddy/frame/vue/知识图谱思维导图.md",
+    "file:D:/zl/Obsidian-知识库/from-workbuddy/tool-use/obsidian-intro.md",
+    "未命名",
+    "创建链接.md"
+  ]
+}
